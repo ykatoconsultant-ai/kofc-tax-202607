@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お申込み｜繁忙期残業を、半分に。— 税理士事務所のためのAIセミナー（7/14 新居浜）</title>
+<meta name="description" content="2026年7月14日（火）新居浜商工会館にて開催。税理士法人出身のAIコンサルが、税理士法第38条を守って伴走。繁忙期残業を半分にするAI実装ロードマップ。参加無料・定員20名・先着順。">
+<meta property="og:title" content="繁忙期残業を、半分に。｜税理士事務所のためのAIセミナー 7/14">
+<meta property="og:description" content="税理士法第38条を守ったAI活用で、繁忙期負担と属人化を構造的に減らす。実演でお見せします。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --navy: #1B2A4A;
+    --navy-2: #24395f;
+    --gold: #C9A24B;
+    --ink: #1a1f2e;
+    --bg: #f5f6f8;
+    --line: #e2e6ec;
+  }
+  body {
+    font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+    line-height: 1.7;
+  }
+
+  /* ── ヒーロー ── */
+  .hero {
+    background: linear-gradient(135deg, #16223d 0%, var(--navy) 45%, var(--navy-2) 100%);
+    color: #fff;
+    padding: 52px 24px 44px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 18% 82%, rgba(201,162,75,0.10) 0%, transparent 55%),
+      radial-gradient(circle at 82% 18%, rgba(255,255,255,0.05) 0%, transparent 55%);
+  }
+  .hero-content { position: relative; z-index: 1; max-width: 660px; margin: 0 auto; }
+  .hero-label {
+    display: inline-block;
+    background: rgba(201,162,75,0.16);
+    border: 1px solid var(--gold);
+    color: #f0e2c2;
+    border-radius: 4px;
+    padding: 5px 16px;
+    font-size: 13px; font-weight: 500; letter-spacing: 0.08em;
+    margin-bottom: 18px;
+  }
+  .hero-title {
+    font-family: "Noto Serif JP", serif;
+    font-size: clamp(28px, 6vw, 42px);
+    font-weight: 900; line-height: 1.35; margin-bottom: 14px;
+  }
+  .hero-title .gold { color: var(--gold); }
+  .hero-sub { font-size: clamp(15px, 2.6vw, 18px); font-weight: 700; margin-bottom: 8px; }
+  .hero-tagline { font-size: 14px; opacity: 0.9; margin-bottom: 24px; }
+  .hero-info { display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
+  .hero-info-item { display: flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 500; }
+  .hero-info-icon { width: 18px; height: 18px; color: var(--gold); }
+  .hero-badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .badge { border-radius: 4px; padding: 5px 14px; font-size: 13px; font-weight: 700; }
+  .badge-free { background: var(--gold); color: var(--navy); }
+  .badge-limit { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.35); color: #fff; }
+
+  /* ── メイン ── */
+  .main { max-width: 660px; margin: 0 auto; padding: 32px 18px 48px; }
+  section { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 28px 24px; margin-bottom: 22px; }
+  h2 { font-size: 19px; font-weight: 900; color: var(--navy); margin-bottom: 16px; padding-left: 12px; border-left: 4px solid var(--gold); }
+
+  .overview-grid { display: grid; grid-template-columns: 88px 1fr; gap: 10px 14px; font-size: 15px; }
+  .overview-label { font-weight: 700; color: var(--navy); }
+  .overview-note { margin-top: 18px; padding: 14px 16px; background: #f7f4ec; border: 1px solid #e7dcc2; border-radius: 8px; font-size: 14px; color: #4a4230; }
+
+  /* ── フォーム ── */
+  .form-desc { font-size: 14px; color: #555; margin-bottom: 20px; }
+  .form-group { margin-bottom: 18px; }
+  .form-row { display: flex; gap: 14px; }
+  .form-row .form-group { flex: 1; }
+  label { display: block; font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 7px; }
+  .required { background: #c0392b; color: #fff; font-size: 11px; font-weight: 700; border-radius: 3px; padding: 1px 7px; margin-left: 8px; }
+  .optional { background: #e8ebf0; color: #667; font-size: 11px; font-weight: 700; border-radius: 3px; padding: 1px 7px; margin-left: 8px; }
+  input[type=text], input[type=email], input[type=tel], select, textarea {
+    width: 100%; padding: 11px 13px; border: 1px solid #cdd3dc; border-radius: 7px;
+    font-size: 15px; font-family: inherit; color: var(--ink); background: #fff;
+  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,162,75,0.15); }
+  textarea { min-height: 84px; resize: vertical; }
+  .radio-group { display: flex; flex-direction: column; gap: 9px; }
+  .radio-group label { display: flex; align-items: center; gap: 9px; font-weight: 400; margin-bottom: 0; cursor: pointer; padding: 9px 12px; border: 1px solid #cdd3dc; border-radius: 7px; }
+  .radio-group input { width: auto; }
+  .privacy-check { display: flex; align-items: flex-start; gap: 9px; margin: 22px 0; font-size: 13px; color: #555; }
+  .privacy-check input { margin-top: 4px; }
+  .submit-btn {
+    width: 100%; padding: 16px; background: var(--navy); color: #fff; border: none; border-radius: 8px;
+    font-size: 17px; font-weight: 700; font-family: inherit; cursor: pointer; transition: background .2s;
+    border-bottom: 3px solid var(--gold);
+  }
+  .submit-btn:hover { background: var(--navy-2); }
+  .submit-btn:disabled { opacity: .6; cursor: not-allowed; }
+  .form-footer { margin-top: 16px; font-size: 13px; color: #667; text-align: center; }
+  .field-note { margin-top: 7px; font-size: 12px; color: #8a93a3; }
+
+  /* ── 完了画面 ── */
+  .thanks-screen { display: none; text-align: center; }
+  .check-icon { width: 64px; height: 64px; background: var(--navy); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; }
+  .thanks-screen h2 { border: none; padding: 0; justify-content: center; text-align: center; }
+  .thanks-screen p { font-size: 15px; color: #444; margin-top: 10px; }
+
+  .footer { text-align: center; padding: 24px; font-size: 12px; color: #8a93a3; }
+
+  @media (max-width: 520px) {
+    .form-row { flex-direction: column; gap: 0; }
+    .overview-grid { grid-template-columns: 76px 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <span class="hero-label">SEMINAR ｜ 2026.7.14（火） 新居浜</span>
+    <h1 class="hero-title">繁忙期残業を、<span class="gold">半分に。</span></h1>
+    <p class="hero-sub">税理士事務所のための AI実装ロードマップ</p>
+    <p class="hero-tagline">税理士法人出身のAIコンサルが、税理士法第38条を守って伴走します。</p>
+    <div class="hero-info">
+      <div class="hero-info-item">
+        <svg class="hero-info-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span>7月14日（火）14:00〜16:00</span>
+      </div>
+      <div class="hero-info-item">
+        <svg class="hero-info-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>新居浜商工会館</span>
+      </div>
+    </div>
+    <div class="hero-badges">
+      <span class="badge badge-free">参加無料</span>
+      <span class="badge badge-limit" id="heroBadge">定員20名・先着順</span>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+
+  <!-- セミナー概要 -->
+  <section class="overview">
+    <h2>セミナー概要</h2>
+    <div class="overview-grid">
+      <span class="overview-label">日時</span>
+      <span>2026年7月14日（火）14:00〜16:00（開場13:45）</span>
+      <span class="overview-label">会場</span>
+      <span>新居浜商工会館</span>
+      <span class="overview-label">参加費</span>
+      <span>無料</span>
+      <span class="overview-label">定員</span>
+      <span id="capacityInfo">20名（先着順）</span>
+      <span class="overview-label">対象</span>
+      <span>税理士・税理士法人の先生方、事務所員の皆様</span>
+      <span class="overview-label">主催</span>
+      <span>株式会社KofC</span>
+    </div>
+    <div class="overview-note">
+      文章の要約や下書き——ChatGPTやGeminiでできることは、もう“入口”です。<br>
+      本セミナーでお見せするのは、各事務所のやり方を<strong>“覚えて動く”AI</strong>。実際の画面で実演します。
+    </div>
+  </section>
+
+  <!-- 申込フォーム -->
+  <section class="form-card" id="formSection">
+    <h2>参加申込フォーム</h2>
+    <p class="form-desc">以下の項目をご記入のうえ、お申込みください。お一人でのご参加も、事務所単位でのご参加も歓迎いたします。</p>
+
+    <form id="registrationForm" onsubmit="handleSubmit(event)">
+      <!-- 事務所名 -->
+      <div class="form-group">
+        <label>事務所名<span class="required">必須</span></label>
+        <input type="text" name="officeName" required placeholder="例：○○税理士事務所 / 税理士法人○○">
+      </div>
+
+      <!-- 氏名 -->
+      <div class="form-row">
+        <div class="form-group">
+          <label>お名前(姓)<span class="required">必須</span></label>
+          <input type="text" name="lastName" required placeholder="山田">
+        </div>
+        <div class="form-group">
+          <label>お名前(名)<span class="required">必須</span></label>
+          <input type="text" name="firstName" required placeholder="太郎">
+        </div>
+      </div>
+
+      <!-- お立場 -->
+      <div class="form-group">
+        <label>お立場<span class="required">必須</span></label>
+        <select name="position" required>
+          <option value="" disabled selected>選択してください</option>
+          <option value="所長・代表税理士">所長・代表税理士</option>
+          <option value="税理士（所属）">税理士（所属）</option>
+          <option value="職員・スタッフ">職員・スタッフ</option>
+          <option value="その他">その他</option>
+        </select>
+      </div>
+
+      <!-- 連絡先 -->
+      <div class="form-row">
+        <div class="form-group">
+          <label>メールアドレス<span class="required">必須</span></label>
+          <input type="email" name="email" required placeholder="info@example.com">
+        </div>
+        <div class="form-group">
+          <label>電話番号<span class="optional">任意</span></label>
+          <input type="tel" name="phone" placeholder="0897-XX-XXXX">
+        </div>
+      </div>
+
+      <!-- 顧問先で最も多い業種 -->
+      <div class="form-group">
+        <label>顧問先で最も多い業種<span class="optional">任意</span></label>
+        <select name="clientIndustry">
+          <option value="" disabled selected>選択してください</option>
+          <option value="建設業">建設業</option>
+          <option value="製造業">製造業</option>
+          <option value="卸売・小売業">卸売・小売業</option>
+          <option value="サービス業">サービス業</option>
+          <option value="運輸・物流">運輸・物流</option>
+          <option value="飲食業">飲食業</option>
+          <option value="医療・福祉">医療・福祉</option>
+          <option value="不動産業">不動産業</option>
+          <option value="農業・農業法人">農業・農業法人</option>
+          <option value="多業種にわたる">多業種にわたる</option>
+          <option value="その他">その他</option>
+        </select>
+      </div>
+
+      <!-- 主にお使いの会計ソフト -->
+      <div class="form-group">
+        <label>事務所で主にお使いの会計ソフト<span class="optional">任意</span></label>
+        <select name="accountingSoftware">
+          <option value="" disabled selected>選択してください</option>
+          <option value="TKC">TKC</option>
+          <option value="freee">freee（フリー）</option>
+          <option value="マネーフォワード">マネーフォワード</option>
+          <option value="弥生">弥生会計</option>
+          <option value="その他">その他</option>
+        </select>
+      </div>
+
+      <!-- 事務所の規模・参加人数 -->
+      <div class="form-row">
+        <div class="form-group">
+          <label>事務所の規模<span class="optional">任意</span></label>
+          <select name="staffSize">
+            <option value="" disabled selected>選択してください</option>
+            <option value="1〜4名">1〜4名</option>
+            <option value="5〜9名">5〜9名</option>
+            <option value="10〜29名">10〜29名</option>
+            <option value="30名以上">30名以上</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>ご参加人数<span class="required">必須</span></label>
+          <select name="partySize" required>
+            <option value="" disabled selected>選択してください</option>
+            <option value="1名">1名</option>
+            <option value="2名">2名</option>
+            <option value="3名">3名</option>
+          </select>
+          <p class="field-note">※お申し込みは1事務所あたり3名までとさせていただきます。</p>
+        </div>
+      </div>
+
+      <!-- AI活用状況 -->
+      <div class="form-group">
+        <label>現在のAI活用状況<span class="required">必須</span></label>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="aiStatus" value="聞いたことはあるが、使ったことはない" required>
+            <span>聞いたことはあるが、使ったことはない</span>
+          </label>
+          <label>
+            <input type="radio" name="aiStatus" value="少し使ったことがある">
+            <span>少し使ったことがある（個人的に試した程度）</span>
+          </label>
+          <label>
+            <input type="radio" name="aiStatus" value="事務所の業務で使っている">
+            <span>事務所の業務で使っている</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- お困り・知りたいこと -->
+      <div class="form-group">
+        <label>今いちばんお困りのこと・セミナーで知りたいこと<span class="optional">任意</span></label>
+        <textarea name="concerns" placeholder="例：記帳代行の入力負担を減らしたい／ベテランの仕訳判断が属人化している／繁忙期の残業をどうにかしたい／守秘義務を守ってAIを使う方法を知りたい、など"></textarea>
+      </div>
+
+      <!-- きっかけ -->
+      <div class="form-group">
+        <label>本セミナーを何でお知りになりましたか<span class="optional">任意</span></label>
+        <select name="source">
+          <option value="" disabled selected>選択してください</option>
+          <option value="四国税理士会新居浜支部のご案内">四国税理士会新居浜支部のご案内</option>
+          <option value="新居浜法人会のメルマガ">新居浜法人会のメルマガ</option>
+          <option value="知人・同業からの紹介">知人・同業からの紹介</option>
+          <option value="KofCのHP・SNS">KofCのHP・SNS</option>
+          <option value="その他">その他</option>
+        </select>
+      </div>
+
+      <!-- プライバシー同意 -->
+      <div class="privacy-check">
+        <input type="checkbox" id="privacyCheck" required>
+        <label for="privacyCheck" style="font-weight:400; margin-bottom:0;">
+          ご記入いただいた情報は、本セミナーのご連絡および株式会社KofCからのご案内のみに使用し、第三者へ提供することはありません。
+        </label>
+      </div>
+
+      <button type="submit" class="submit-btn">この内容で申し込む</button>
+
+      <p class="form-footer">
+        お申込み確認のメールを、ご記入のメールアドレスに送信いたします。<br>
+        お問い合わせ：0897-29-3206（平日9:00-17:00）／ y.kato@kofc-ai.com
+      </p>
+    </form>
+  </section>
+
+  <!-- 送信完了画面（通常） -->
+  <section class="form-card thanks-screen" id="thanksSection">
+    <div class="check-icon">
+      <svg width="30" height="30" fill="none" stroke="#fff" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+    </div>
+    <h2>お申込みありがとうございます</h2>
+    <p>
+      ご記入のメールアドレスに確認メールをお送りいたします。<br>
+      当日は14:00までに新居浜商工会館へお越しください（開場13:45）。<br><br>
+      ご不明点がございましたら、お気軽にご連絡ください。<br>
+      <strong>株式会社KofC</strong><br>
+      0897-29-3206 ／ y.kato@kofc-ai.com
+    </p>
+  </section>
+
+  <!-- 送信完了画面（キャンセル待ち） -->
+  <section class="form-card thanks-screen" id="waitlistSection">
+    <div class="check-icon" style="background: var(--gold);">
+      <svg width="30" height="30" fill="none" stroke="#fff" stroke-width="3" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01M12 2a10 10 0 100 20 10 10 0 000-20z"/></svg>
+    </div>
+    <h2>ご登録ありがとうございます</h2>
+    <p>
+      大変ありがたいことに、7/14開催分は<strong>満席</strong>となりました。<br>
+      現在<strong>キャンセル待ち</strong>でのご登録を承っております。<br><br>
+      キャンセルが出た場合は、優先的にご連絡いたします。<br><br>
+      また、セミナーを待たずに<strong>個別相談（無料の業務診断）</strong>も可能です。<br>
+      ご希望の方は、確認メールにご返信ください。<br><br>
+      <strong>株式会社KofC</strong><br>
+      0897-29-3206 ／ y.kato@kofc-ai.com
+    </p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026 株式会社KofC
+</footer>
+
+<script>
+// ★★ デプロイ後、GASウェブアプリのURLを下記に貼り付けてください ★★
+// （GAS で setup() 実行 → デプロイ → 「ウェブアプリ」のURLをコピー）
+const GAS_URL = "https://script.google.com/macros/s/AKfycbyiGw5_lIULAWfPWz8Au7eZGdGqFmssL4G-3EopLxCHzfaqeqKQCvbqLlkwNTVoBFPW/exec";
+
+// ページ読み込み時に残席数を取得
+(async function loadRemaining() {
+  if (!GAS_URL.startsWith("https://")) return; // 未設定時はデフォルト表記のまま
+  try {
+    const res = await fetch(GAS_URL);
+    const data = await res.json();
+    const count = data.count;
+    const capacity = 20;
+
+    const badge = document.getElementById('heroBadge');
+    const info = document.getElementById('capacityInfo');
+
+    if (count >= capacity) {
+      badge.textContent = '満席（キャンセル待ち受付中）';
+      badge.style.background = '#c0392b';
+      badge.style.borderColor = '#c0392b';
+      info.innerHTML = '<strong style="color:#c0392b;">【満席】</strong>現在キャンセル待ちでの受付となります';
+    } else {
+      const remaining = capacity - count;
+      badge.textContent = '定員20名・残り' + remaining + '席';
+      info.innerHTML = '20名（先着順／<strong>残り' + remaining + '席</strong>）';
+    }
+  } catch (e) {
+    // 取得失敗時はデフォルト表記のまま
+  }
+})();
+
+async function handleSubmit(e) {
+  e.preventDefault();
+  const form = e.target;
+  const submitBtn = form.querySelector('.submit-btn');
+
+  if (!GAS_URL.startsWith("https://")) {
+    alert("申込先が未設定です。お手数ですが y.kato@kofc-ai.com までご連絡ください。");
+    return;
+  }
+
+  const formData = new FormData(form);
+  const data = {};
+  formData.forEach((value, key) => { data[key] = value; });
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = '送信中...';
+
+  try {
+    const response = await fetch(GAS_URL, {
+      method: "POST",
+      body: JSON.stringify(data)
+    });
+    const result = await response.json();
+
+    if (result.status === "ok") {
+      document.getElementById('formSection').style.display = 'none';
+      if (result.waitlist) {
+        document.getElementById('waitlistSection').style.display = 'block';
+      } else {
+        document.getElementById('thanksSection').style.display = 'block';
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      throw new Error(result.message || "送信に失敗しました");
+    }
+  } catch (error) {
+    console.error("送信エラー:", error);
+    alert("送信中にエラーが発生しました。お手数ですが、しばらく経ってから再度お試しください。\n\n直接のお申込み・お問い合わせ：0897-29-3206 ／ y.kato@kofc-ai.com");
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'この内容で申し込む';
+  }
+}
+</script>
+
+</body>
+</html>
